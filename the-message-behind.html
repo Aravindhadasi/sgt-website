@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html id="sgt-page-top" lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Die Botschaft hinter A Universe Within – Many Pieces. One World. One Whole.">
 <title>The Message Behind | A Universe Within – SGT</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@ h2{font-size:38px;margin:36px 0 12px}
 footer{text-align:center;border-top:1px solid #e6dccc;padding:25px;color:#6c646c;font-size:12px}
 .en{display:none}html[lang=en] .en{display:block}html[lang=en] .de{display:none}
 @media(max-width:600px){main{padding:42px 20px 60px}.three{grid-template-columns:1fr}h2{font-size:32px}}
-</style></head>
+</style><style>.sgt-to-top{position:fixed;z-index:30;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .9rem;border:1px solid #cbb8dd;border-radius:2rem;background:#f3eaf9;color:#4b345f;font:700 .85rem/1.2 Raleway,Arial,sans-serif;text-decoration:none;box-shadow:0 3px 12px #36214420}.sgt-to-top[hidden]{display:none}.sgt-to-top:hover,.sgt-to-top:focus-visible{background:#e8d8f3}.sgt-to-top:focus-visible{outline:2px solid #4b345f;outline-offset:3px}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.sgt-to-top span{display:none}html[lang=de] .sgt-to-top .de,html[lang=en] .sgt-to-top .en,html[lang=fr] .sgt-to-top .fr,html[lang=it] .sgt-to-top .it{display:inline}</style></head>
 <body><header><a class="brand" href="/">Sadhana Games &amp; Tools</a><button id="lang" type="button" aria-label="Switch language">EN</button></header>
 <main>
 <div class="eyebrow">The Message Behind the Puzzle</div>
@@ -50,4 +50,4 @@ footer{text-align:center;border-top:1px solid #e6dccc;padding:25px;color:#6c646c
 </div>
 </main><footer>Sadhana Games &amp; Tools · More than just a game.</footer>
 <script>document.getElementById('lang').addEventListener('click',function(){let en=document.documentElement.lang!=='en';document.documentElement.lang=en?'en':'de';this.textContent=en?'DE':'EN';});</script>
-</body></html>
+<a class="sgt-to-top" href="#sgt-page-top" hidden><span class="de">Nach oben</span><span class="en">Back to top</span><span class="fr">Haut de page</span><span class="it">Torna in alto</span></a><script>(()=>{const link=document.querySelector('.sgt-to-top');const update=()=>{link.hidden=window.scrollY<320&&document.activeElement!==link};window.addEventListener('scroll',update,{passive:true});link.addEventListener('blur',update);update()})();</script></body></html>
